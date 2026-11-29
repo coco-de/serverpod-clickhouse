@@ -1,0 +1,9 @@
+.dart_tool/
+.packages
+pubspec.lock
+build/
+.github/
+.claude/
+CLAUDE.md
+.release-please-manifest.json
+release-please-config.json
