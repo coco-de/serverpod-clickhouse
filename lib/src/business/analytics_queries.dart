@@ -939,7 +939,6 @@ class FunnelResult {
 
     // 각 단계별 결과 생성
     final stepResults = <FunnelStep>[];
-    int remainingUsers = totalUsers;
 
     for (var i = 0; i < steps.length; i++) {
       final stepIndex = i + 1;

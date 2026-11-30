@@ -233,7 +233,7 @@ BiEventProps.stepIndex
 // ... 다수 속성
 ```
 
-자세한 내용은 [BI 이벤트 가이드](docs/BI_EVENTS_GUIDE.md)를 참조하세요.
+자세한 내용은 [BI 이벤트 가이드](doc/BI_EVENTS_GUIDE.md)를 참조하세요.
 
 ## Flutter 통합
 
@@ -244,7 +244,7 @@ Flutter 앱에서 자동으로 이벤트를 추적하는 Observer 패턴을 제�
 - **ClickHouseLifecycleObserver** - 앱 라이프사이클 추적
 - **ClickHouseDioInterceptor** - API 호출 성능 추적
 
-자세한 구현 예시는 [BI 이벤트 가이드 - Flutter 통합](docs/BI_EVENTS_GUIDE.md#flutter-통합-가이드)을 참조하세요.
+자세한 구현 예시는 [BI 이벤트 가이드 - Flutter 통합](doc/BI_EVENTS_GUIDE.md#flutter-통합-가이드)을 참조하세요.
 
 ## 기본 테이블 스키마
 
@@ -310,7 +310,7 @@ serverpod_clickhouse/
 │       │   └── sync_to_clickhouse_call.dart
 │       └── models/                     # Serverpod 모델
 │           └── *.spy.yaml
-├── docs/
+├── doc/
 │   └── BI_EVENTS_GUIDE.md              # BI 이벤트 상세 가이드
 ├── example/
 │   └── serverpod_integration.dart      # 통합 예시
@@ -321,8 +321,8 @@ serverpod_clickhouse/
 
 ## 문서
 
-- [BI 이벤트 가이드](docs/BI_EVENTS_GUIDE.md) - 이벤트 정의, Flutter 통합, 경로 분석
-- [ClickHouse Cloud 설정 가이드](docs/CLICKHOUSE_CLOUD_SETUP.md) - Cloud 설정, ClickPipes CDC 구성
+- [BI 이벤트 가이드](doc/BI_EVENTS_GUIDE.md) - 이벤트 정의, Flutter 통합, 경로 분석
+- [ClickHouse Cloud 설정 가이드](doc/CLICKHOUSE_CLOUD_SETUP.md) - Cloud 설정, ClickPipes CDC 구성
 
 ## License
 
